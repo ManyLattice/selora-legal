@@ -26,114 +26,78 @@
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p class="date">Effective date: 7 November 2026</p>
+    <p class="date">Effective date: 10 November 2026</p>
 
     <h2>Introduction</h2>
     <p>ManyLattice ("we", "our", "us") operates Selora, a personal manifestation and ritual-tracking app for iOS. This Privacy Policy explains how we handle your information when you use the app.</p>
-    <p>Selora is designed to work on your device. Your personal content - your intentions, your practice progress, your vision board images and captions, and your saved affirmations - stays on your device and in your own private iCloud account. We cannot read it.</p>
-    <p>We do not operate a server, and the app does not send us any data: it has no analytics service, no advertising and no account system. The only data that leaves your device is iCloud sync to your own private iCloud database and the app's communication with Apple for purchases, both described below.</p>
+    <p>Your personal content - your intentions, your practice progress, your vision board images and captions, and your saved affirmations - stays on your device and in your own private iCloud account. We cannot read it. We do not operate a server, and the app has no advertising and no account system. The app sends limited usage events and crash reports to Google through Firebase, described below. They never contain your personal content.</p>
 
     <h2>Information We Collect</h2>
 
     <h3>Content You Create</h3>
     <ul>
-        <li>Selora stores the intentions you set, your daily 369 practice progress, the images and captions you add to your vision board, and the affirmations you mark as favourites.</li>
-        <li>For the 369 practice, the app records only the day, the time slot and how many repetitions you have completed. The text you type while practising is not saved anywhere.</li>
-        <li>This content is saved in the app's local database on your device. Your reminder times and whether you finished onboarding are stored only on your device and are not synced.</li>
-        <li>If you are signed in to iCloud on your device, this content also syncs through Apple's CloudKit service to your own private iCloud database, so it is available on your other devices. Selora has no separate sync switch: sync follows your device's iCloud settings, and without iCloud the content stays on the device. This copy belongs to your Apple Account. We do not operate a server, we have no account with access to it, and we cannot view your content.</li>
-        <li>We never transmit your content to us or to any third party.</li>
+        <li>Selora stores your intentions, your daily 369 practice progress, your vision board images and captions, and your favourite affirmations in the app's local database on your device. For the 369 practice, the app records only the day, the time slot and the number of repetitions; the text you type while practising is not saved.</li>
+        <li>If you are signed in to iCloud, this content syncs through Apple's CloudKit to your own private iCloud database, so it is available on your other devices. Sync follows your device's iCloud settings. Reminder times and onboarding status stay only on the device.</li>
+        <li>Vision board images come from Apple's standard photo picker: the app receives only the images you choose, not your whole photo library.</li>
     </ul>
 
-    <h3>Photos You Add to Your Vision Board</h3>
+    <h3>Usage Analytics (Firebase Analytics)</h3>
     <ul>
-        <li>When you add an image to your vision board, Selora uses Apple's standard photo picker. The app receives only the specific images you choose - it does not request access to your photo library as a whole.</li>
-        <li>Selected images are stored in the app's local database on your device, and sync to your private iCloud database if iCloud is enabled.</li>
-        <li>Your images are never uploaded to our servers, because we do not operate any.</li>
+        <li>Selora uses Firebase Analytics, a Google service, to see in aggregate how the app is used so we can improve it. Collection starts when you first open the app, and there is no setting in the app to turn it off.</li>
+        <li>The app sends a fixed list of events with preset values and never any text you wrote: app opened, onboarding started, theme selected, intention created, notification permission answered, first 369 practice completed, returned on day 2, streak reached, paywall shown, and trial started or subscription purchased (with the feature that opened the purchase screen and the PRO plan: weekly, annual or lifetime; no prices or payment details).</li>
+        <li>Firebase also adds a random identifier for each installation of the app (not linked to your name, email or Apple Account), your device model, iOS version, language and app version, session information, and your approximate location (country or city) derived from your IP address.</li>
     </ul>
 
-    <h3>Usage Analytics</h3>
+    <h3>Crash Reports (Firebase Crashlytics)</h3>
+    <p>If the app crashes, Firebase Crashlytics sends a crash report to Google the next time the app is opened: the technical state of the app (stack traces, app version, device model and iOS version) with an installation identifier. We use crash reports only to fix bugs.</p>
+
+    <h3>Notifications and Purchases</h3>
     <ul>
-        <li>Selora does not send usage analytics to us or to any third party, and it contains no analytics or advertising SDK.</li>
-        <li>The app writes a few event names to your device's system log for diagnostics - for example that the app was opened or that a practice session was completed. These entries never include your intentions, captions or images, stay on your device and are not sent anywhere.</li>
+        <li>Reminders for your 369 practice are local notifications scheduled and delivered by your device, not sent through any server.</li>
+        <li>PRO subscriptions and the lifetime unlock are processed by Apple through the App Store. The app checks your PRO access with Apple's StoreKit on your device. We do not receive your payment details or Apple Account credentials.</li>
     </ul>
 
-    <h3>Notifications</h3>
+    <h2>What We Do Not Collect</h2>
     <ul>
-        <li>If you allow notifications, Selora schedules local reminders on your device for your 369 practice slots.</li>
-        <li>These reminders are generated and delivered entirely by your device. No notification content is sent through our servers or any third-party push service.</li>
-        <li>You can withdraw notification permission at any time in iOS Settings. The app continues to work without it.</li>
-    </ul>
-
-    <h3>Purchases</h3>
-    <ul>
-        <li>Selora offers optional PRO subscriptions and a one-time lifetime unlock. All purchases are processed by Apple through the App Store.</li>
-        <li>The app checks with Apple's StoreKit, on your device, whether your PRO access is active. We do not receive your purchase records, payment card details, billing address or Apple Account credentials. Apple may provide us with aggregated sales and subscription reports that do not identify individual users.</li>
-    </ul>
-
-    <h2>Information We Do NOT Collect</h2>
-    <ul>
-        <li>We do not require an account, a login, an email address or a phone number. Selora works without you telling us who you are.</li>
-        <li>We do not upload your intentions, practice progress, vision board images or favourites to any server we control.</li>
-        <li>We do not use advertising, ad networks or ad tracking. The app contains no advertising SDK and does not ask for permission to track you across other apps and websites.</li>
-        <li>We do not sell or rent your personal information to anyone.</li>
-        <li>We do not collect your location, and the app never asks for location permission.</li>
-        <li>We do not collect your contacts, calendar, health data, microphone input or camera input. The app does not request access to any of these.</li>
-        <li>We do not send your content to any external AI or cloud processing service. Selora's affirmation texts are a fixed, curated set included in the app itself - they are not generated by an AI service, and nothing you write is sent anywhere for analysis.</li>
+        <li>No account, login, email or phone number.</li>
+        <li>No advertising or ad tracking. The app does not read Apple's advertising identifier (IDFA) and does not ask for App Tracking Transparency permission.</li>
+        <li>Your intentions, 369 practice entries, vision board images and captions, and favourites never leave your device and your own iCloud.</li>
+        <li>No precise location, contacts, calendar, health data, microphone or camera.</li>
+        <li>We do not sell your personal information.</li>
     </ul>
 
     <h2>Sharing of Information</h2>
-    <p>We do not sell your personal data to third parties. We share information only in these limited cases:</p>
     <ul>
-        <li><strong>Apple</strong> - for iCloud sync of your own content to your own private database (including the silent notifications that tell your devices the iCloud data has changed) and for App Store purchase processing. Apple's handling of this data is governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
-        <li><strong>Apps you choose</strong> - if you use the share button on an affirmation, iOS passes that affirmation's text to the app you pick. You start this, and we do not receive it.</li>
-        <li><strong>Legal requirements</strong> - if required by law, we may disclose information we hold. In practice we hold no personal content, so there is very little to disclose.</li>
+        <li><strong>Google (Firebase)</strong> - processes analytics and crash data under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase Data Processing and Security Terms</a>. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+        <li><strong>Google's own use of analytics data</strong> - data sharing is turned on in our Google Analytics account, so Google may use the analytics data to improve its products and services, for modeling and benchmarking, and for technical support; with Recommendations for your business, Google can also use our account data to give us business recommendations. Google signals and ads personalization are turned off. See <a href="https://support.google.com/analytics/answer/1011397">Data sharing settings</a>.</li>
+        <li><strong>Apple</strong> - iCloud sync of your content and App Store purchases, under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+        <li><strong>Apps you choose</strong> - when you share an affirmation, iOS passes its text to the app you pick.</li>
+        <li><strong>Legal requirements</strong> - we may disclose information we hold if required by law.</li>
     </ul>
 
-    <h2>Legal Basis for Processing (EEA and UK users)</h2>
-    <p>If you are in the European Economic Area or the United Kingdom, we process data on the following bases:</p>
-    <ul>
-        <li><strong>Performance of a contract</strong> - checking your purchase and entitlement information on your device so the app can provide the PRO features you paid for.</li>
-        <li><strong>Consent</strong> - notifications and access to individual photos, each of which you grant explicitly through an iOS permission prompt and can withdraw at any time in iOS Settings.</li>
-    </ul>
+    <h2>Legal Basis (EEA and UK)</h2>
+    <p>We check your purchases to provide the PRO features you paid for (contract), collect usage events and crash reports to improve the app (legitimate interests), and use notifications and photos only with your permission (consent).</p>
 
-    <h2>Your Rights</h2>
-    <p>Because your content lives on your device and in your own iCloud account, you already have direct control over it:</p>
-    <ul>
-        <li><strong>Access and export</strong> - your content is visible in the app at any time. Data stored in your private iCloud database is also covered by Apple's own data access and export tools for your Apple Account.</li>
-        <li><strong>Correction</strong> - you can replace your intention and delete and re-add vision board items directly in the app.</li>
-        <li><strong>Deletion</strong> - in the app you can delete vision board items and remove favourite affirmations. Replacing an intention keeps the earlier one in the app's database as inactive, and your practice counters stay too; the app has no screen for deleting them. Deleting the app removes its local database from your device, including all of this. To remove the synced copy, delete Selora's data from iCloud in iOS Settings under your Apple Account. Turning iCloud off or switching Apple Account can leave synced data in the earlier account's iCloud, and you can remove it there the same way.</li>
-    </ul>
-    <p>If you are in the EEA, the UK or another region with comparable law, you also have the right to request access to, correction of, or deletion of personal data we hold about you, to request restriction of or object to processing, to data portability, and to withdraw consent.</p>
-    <p>Please note the practical limits on what we can look up: we do not receive or hold your content or any usage data, so there is generally nothing on our side to access, correct or delete. The only information we would hold about you is what you choose to send us when you contact us. Your data is on your device and in your own iCloud account, where the steps above give you full control.</p>
-    <p>To exercise any of these rights, contact us using the details in the Contact section below. You also have the right to lodge a complaint with your local data protection supervisory authority.</p>
+    <h2>Your Rights and Choices</h2>
+    <p>Your content is in the app and in your iCloud account, where you can view and delete it. Deleting the app removes its local data; to remove the synced copy, delete Selora's data from iCloud in iOS Settings. Analytics and crash data are tied only to a random installation identifier, so we usually cannot find the records of your device. To stop sending analytics and crash reports, delete the app.</p>
+    <p>Depending on where you live, you may have the right to access, correct or delete your data, to object to processing and to complain to a data protection authority. Contact us to exercise these rights.</p>
 
-    <h2>Your California Privacy Rights</h2>
-    <p>If you are a California resident, you have the right to know what personal information is collected, to request deletion or correction of it, to opt out of the sale or sharing of personal information, and not to be discriminated against for exercising these rights.</p>
-    <p><strong>We do not sell your personal information, and we do not share it for cross-context behavioural advertising.</strong></p>
-    <p>The app does not send us any personal information, so we collect none through it: no identifiers, no usage or network activity data, no geolocation data and no purchase records. Whether your PRO access is active is checked on your device by Apple's StoreKit, and we do not receive that result. The only personal information we could hold is what you send us when you contact us, such as your Telegram username and your message, which we use only to reply to you.</p>
-    <p>We do not collect sensitive personal information as defined by the CPRA, and we do not use or disclose personal information for any other purpose.</p>
+    <h2>California Privacy Rights</h2>
+    <p>We do not sell your personal information, and we do not share it for cross-context behavioural advertising. Google receives the analytics data described above and may use it according to our <a href="https://support.google.com/analytics/answer/1011397">data sharing settings</a>.</p>
 
-    <h2>International Data Transfers</h2>
-    <p>We do not receive your data, so we do not transfer it. Your content is not transferred by us at all - iCloud sync happens between your device and your own Apple account, governed by Apple's terms, and Apple may process it on servers outside your country.</p>
+    <h2>International Transfers</h2>
+    <p>Google may process Firebase data in the United States and other countries.</p>
 
     <h2>Data Retention</h2>
-    <ul>
-        <li><strong>Your content</strong> - kept on your device until you delete it or delete the app. The iCloud copy is kept in your Apple Account until you remove it.</li>
-        <li><strong>Purchase and entitlement records</strong> - held by Apple according to Apple's own retention policies.</li>
-        <li><strong>Messages you send us</strong> - kept in our Telegram conversation with you for as long as needed to help you; you can ask us to delete them.</li>
-    </ul>
-
-    <h2>Data Security</h2>
-    <p>Your content is protected by your device's own security, including the device passcode and iOS file encryption, and by Apple's security for iCloud data. We use standard measures to protect the limited data we handle. No method of electronic storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
+    <p>Your content stays on your device and in your iCloud until you delete it. Analytics data is kept for the retention period set in our Google Analytics settings. Crashlytics keeps crash reports for 90 days.</p>
 
     <h2>Children's Privacy</h2>
-    <p>Selora is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will address it.</p>
+    <p>Selora is not directed at children under 13, and we do not knowingly collect personal information from children under 13.</p>
 
     <h2>Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time - for example if we add a feature that handles data differently. Changes will be posted on this page with an updated effective date. Significant changes will be reflected in the app.</p>
+    <p>We may update this policy. Changes will be posted on this page with a new effective date.</p>
 
     <h2>Contact</h2>
-    <p>For support, questions about this Privacy Policy, privacy requests, or to exercise any of the rights described above, contact us on Telegram: <a href="https://t.me/ManyLattice">@ManyLattice</a>. We aim to respond within 30 days. Telegram's own privacy policy applies to that conversation.</p>
-    <p>You can also reach us through the <a href="support.html">support page</a> for Selora.</p>
+    <p>Questions or privacy requests: Telegram <a href="https://t.me/ManyLattice">@ManyLattice</a> or email <a href="mailto:hakarim81@gmail.com">hakarim81@gmail.com</a>. See also the <a href="support.html">support page</a>.</p>
 </body>
 </html>
